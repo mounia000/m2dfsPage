@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>M2 Info - Squad Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>M2 Info - Squad Page</h1>
+    <p>Clique sur un camarade pour voir son profil</p>
+  </header>
+
+  <!-- Barre de recherche -->
+  <section class="search-section">
+    <input 
+      type="text" 
+      id="searchInput" 
+      placeholder="🔍 Search student "
+      onkeyup="filterStudents()">
+  </section>
+
+  <main class="gallery" id="gallery">
+    <div class="student-card" onclick="showProfile('MouniaBessam')">
+      <img src="images/MouniaBessam.PNG" alt="Photo de MouniaBessam">
+      <p>Bessam Mounia</p>
+    </div>
+
+    <div class="student-card" onclick="showProfile('Manel')">
+      <img src="images/Manel.PNG" alt="Photo de Manel">
+      <p>Manal EZ-ZAHER</p>
+    </div>
+
+    <div class="student-card" onclick="showProfile('clementine')">
+      <img src="images/clementine.PNG" alt="Photo de Clémentine">
+      <p>Clementine MIRANDE</p>
+    </div>
+
+    <div class="student-card" onclick="showProfile('abdou')">
+      <img src="images/Abdou.PNG" alt="Photo de Abdou">
+      <p>Abdou samath SECK</p>
+    </div>
+
+    <div class="student-card" onclick="showProfile('Achile')">
+      <img src="images/Achile.PNG" alt="Photo de Achile">
+      <p>Achille POIRIER</p>
+    </div>
+
+    <div class="student-card" onclick="showProfile('Ahmed')">
+      <img src="images/Ahmed.PNG" alt="Photo de Ahmed">
+      <p>Ahmed DAHDOUH</p>
+    </div>
+
+    <div class="student-card" onclick="showProfile('Ambroise')">
+      <img src="images/Ambroise.PNG" alt="Photo de Ambroise">
+      <p>Pouwedeou ambroise KILIMOU</p>
+    </div>
+
+    <div class="student-card" onclick="showProfile('Anthony')">
+      <img src="images/Anthony.PNG" alt="Photo de Anthony">
+      <p>Anthony MARCHISELLI</p>
+    </div>
+
+    <div class="student-card" onclick="showProfile('AnthonyM')">
+      <img src="images/AnthonyM.PNG" alt="Photo de Anthony M">
+      <p>Anthony MENGHI M</p>
+    </div>
+
+    <div class="student-card" onclick="showProfile('Badre')">
+      <img src="images/Badre.PNG" alt="Photo de Badre">
+      <p>Badre EL MOURABIT</p>
+    </div>
+
+    <div class="student-card" onclick="showProfile('Dorian')">
+      <img src="images/Dorian.PNG" alt="Photo de Dorian">
+      <p>Dorian LOVICHI</p>
+    </div>
+
+    <div class="student-card" onclick="showProfile('kawther')">
+      <img src="images/kawther.PNG" alt="Photo de Kawther">
+      <p>Kaoutar BENAMEUR</p>
+    </div>
+
+    <div class="student-card" onclick="showProfile('Mattieu')">
+      <img src="images/Mattieu.PNG" alt="Photo de Mattieu">
+      <p>Matthieu MICHELOZZI</p>
+    </div>
+
+    <div class="student-card" onclick="showProfile('Mehdi')">
+      <img src="images/Mehdi.PNG" alt="Photo de Mehdi">
+      <p>Mehdi GHOULAM</p>
+    </div>
+
+    <div class="student-card" onclick="showProfile('Nicolas')">
+      <img src="images/Nicolas.PNG" alt="Photo de Nicolas">
+      <p>Nicolas ROBLES</p>
+    </div>
+
+    <div class="student-card" onclick="showProfile('yassmine')">
+      <img src="images/yassmine.PNG" alt="Photo de Yassmine">
+      <p>Yasmine HAMADENE</p>
+    </div>
+
+    <div class="student-card" onclick="showProfile('youssef')">
+      <img src="images/youssef.PNG" alt="Photo de Youssef">
+      <p>Youssouf MAHAM BOWBA</p>
+    </div>
+
+    <div class="student-card" onclick="showProfile('Hafsa')">
+      <img src="images/Capture.PNG" alt="Photo de Hafsa">
+      <p>Hafsa ABBOURI</p>
+    </div>
+
+    <div class="student-card" onclick="showProfile('thomas')">
+      <img src="images/thomas.PNG" alt="Photo de thomas">
+      <p> Thomas CATTAROSSI DARTIGUELONGUE</p>
+    </div>
+
+    <div class="student-card" onclick="showProfile('Stephane')">
+      <img src="images/Stephane.PNG" alt="Photo de Stephane">
+      <p> Stephane THIRY</p>
+    </div>
+
+    
+ 
+  </main>
+
+  <!-- Modale -->
+  <div id="profile-modal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeProfile()">&times;</span>
+      <div id="profile-details"></div>
+      <div style="text-align:center;margin-top:15px;">
+        
+      </div>
+      <div style="text-align:center;margin-top:15px;">
+        <button onclick="closeProfile()" class="back-btn">🔙 Retour</button>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>Projet réalisé par <strong>Mounia Bessam</strong> – M2 Informatique</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
